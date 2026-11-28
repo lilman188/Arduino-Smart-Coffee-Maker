@@ -48,8 +48,8 @@ The DS1302 RTC module ensures accurate timekeeping, even when the Arduino is res
 
 ### Circuit – Overview
 
-![Hardware connection 1](circuit-1.jpg)
-![Hardware connection 2](circuit-2.jpg)
+![Hardware connection 1](circuit-1.png)
+![Hardware connection 2](circuit-2.png)
 
 ## How It Works
 
