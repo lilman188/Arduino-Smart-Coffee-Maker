@@ -64,7 +64,7 @@ The DS1302 RTC module ensures accurate timekeeping, even when the Arduino is res
 
 Watch the project in operation:
 
-[Project demonstration video]([video/demonstration.mp4](https://youtube.com/shorts/5OZpy7cwUkc?feature=share))
+[Project demonstration video](https://youtube.com/shorts/5OZpy7cwUkc?feature=share)
 
 ## Software Requirements
 
