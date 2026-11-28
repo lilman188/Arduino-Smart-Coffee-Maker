@@ -1,3 +1,5 @@
+This project was developed as part of a university Internet of Things (IoT) course.
+
 # Arduino Smart Coffee Maker
 
 An Arduino-based automatic coffee maker switch controller that uses a servo motor to physically operate the power switch of a coffee machine at a predefined time.
